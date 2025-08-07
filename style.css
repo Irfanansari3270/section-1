@@ -1,0 +1,16 @@
+#sec{
+    color: red;
+    background-color: black;
+    text-align: center;
+}
+.sec1{
+    text-align: right;
+}
+#x{
+    color:aquamarine;
+    text-shadow: 2px 3px 5px green;
+
+}
+.x{
+    color: blue;
+}

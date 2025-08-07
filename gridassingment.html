@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Choose your plan</h1>
+  <p class="subtitle">
+    Be the first to know when boardme launches. Early access users will receive 
+    an extended free trial and early bird pricing options.
+  </p>
+
+  <div class="billing-toggle">
+    Billed monthly
+    <button class="active" aria-pressed="true">Monthly</button> 
+    <button aria-pressed="false">Annually</button>
+    Billed annually
+  </div>
+
+  <div class="plans-container">
+    <div class="plan free">
+      <h3>Free</h3>
+      <div class="price">$0</div>
+      <ul>
+        <li>500 request</li>
+        <li>Unlimited projects</li>
+        <li>
+          extended free trial
+          <span class="for-early-users">FOR EARLY USERS</span>
+        </li>
+      </ul>
+      <button class="create-btn" disabled>Create Account</button>
+    </div>
+
+    <div class="plan standard">
+      <h3>Standard</h3>
+      <div class="price">$99 <span class="monthly-text">/month</span></div>
+      <select aria-label="Select requests" name="requests">
+        <option>2500 requests</option>
+        <option>5000 requests</option>
+        <option>10000 requests</option>
+      </select>
+      <ul>
+        <li>2500 request</li>
+        <li>Unlimited projects</li>
+        <li>
+          extended free trial
+          <span class="for-early-users">FOR EARLY USERS</span>
+        </li>
+      </ul>
+      <button class="create-btn">Create Account</button>
+    </div>
+
+    <div class="plan enterprise">
+      <h3>Enterprise</h3>
+      <div class="price" style="font-weight: 700; font-size: 20px;">Let’s Talk!</div>
+      <ul>
+        <li>500 request</li>
+        <li>Unlimited projects</li>
+        <li>
+          extended free trial
+          <span class="for-early-users">FOR EARLY USERS</span>
+        </li>
+      </ul>
+      <button class="create-btn" disabled>Create Account</button>
+    </div>
+  </div>
+
+  <div class="bottom-note">No credit card required</div>
+</body>
+</html>

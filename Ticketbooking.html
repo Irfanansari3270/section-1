@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Ticket Booking</title>
+
+    <link rel="stylesheet" href="movieticketstyle.css">
+
+</head>
+
+<body>
+
+    <br><br>
+    <h1 class="movie">Book your Movie Ticket </h1>
+    <form action="/book-tickets" method="post"></form>
+
+    <label for="Select Threater"> Select Threater</label>
+    <select id="Threater" name="Threater" required>
+
+        <option value=""> Please Choose an Option</option>
+        <option value="Threater 1">Wave</option>
+        <option value="Threater 2">Fun</option>
+        <option value="Threater 3">Crown</option>
+        <option value="Threater 4">Cinepolis</option>
+        <option value="Threater 5">Lulu</option>
+    </select>
+    <br><br>
+    <label class="x" for="Movie">Select Movie</label>
+    <select id="Movie" name="movie" required>
+        <option value=""> Please choose an Option</option>
+        <option value="movie1">Superman</option>
+        <option value="movie1">Fantastic 4</option>
+        <option value="movie1">Saiyara</option>
+        <option value="movie1">War 2</option>
+    </select>
+    <br><br>
+    <label for="date">Select Date</label>
+    <input type="date" id="date" name="date" required> <br><br>
+
+    <label for="time">Select Show Time:</label>
+    <Select id="time" name="time" required>
+        <option value="">--Please Choose an option--</option>
+        <option value="10:00">10:00 AM</option>
+        <option value="10:00">02:00 PM</option>
+        <option value="10:00">06:00 PM</option>
+    </Select>
+    <br><br>
+
+    <label for="">seat selection</label><br><br>
+    <input type="radio" name="seat">Classic
+    <br>
+    <input type="radio" name="gender">Premium <br>
+
+    <input type="radio" name="gender">VIP
+
+    <br><br>
+    <label> Contact Information</label>
+    <br> <br>
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required>
+    <br><br>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required><br><br>
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" required><br><br>
+
+    <br>
+
+    <button type="submit"> Proceed to payment</button>
+
+
+
+
+    </form>
+
+</body>
+
+</html>

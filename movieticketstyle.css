@@ -1,0 +1,62 @@
+ h1 {
+     color: black;
+     font-size: 30px;
+     text-decoration: underline;
+     text-align: center;
+     font-style: italic;
+ }
+
+ #Threater {
+     background-color: white;
+     color: black;
+ }
+
+ label {
+     color: rgb(0, 0, 0);
+     font-style: italic;
+     font-size: larger;
+ }
+
+ #Movie {
+     font-style: italic;
+     color: black;
+     background-color: white;
+
+ }
+
+ #date {
+     color: black;
+     background-color: white;
+     font-style: italic;
+ }
+
+ #time {
+     color: black;
+     background-color: white;
+     font-style: italic;
+ }
+
+
+
+ input {
+     color: black;
+     background-color: white;
+     font-style: italic;
+ }
+
+ button {
+     background-color: rgb(148, 40, 148);
+     padding: 10px;
+     border: none;
+     color: white;
+     border-radius: 5px;
+     box-shadow: 50px;
+ }
+ body{
+    background-color: aqua;
+margin-top: 50px;
+margin-bottom: 50px;
+margin-left: 15px;
+margin-right: 15px;
+padding: 50;
+ }
